@@ -14,7 +14,7 @@ pipeline {
         stage('1. Checkout Code') {
             steps {
                 echo 'Fetching fresh application code...'
-                git branch: "${ENVIRONMENT.BRANCH}", url: "${ENVIRONMENT.REPO_URL}"
+                git branch: "${env.BRANCH}", url: "${env.REPO_URL}"
             }
         }
 
