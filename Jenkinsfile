@@ -6,8 +6,8 @@ pipeline {
         BRANCH   = 'main'
         
         // insert private IP
-        DB_PRIVATE_IP      = 10.0.3.9
-        BACKEND_PRIVATE_IP = 10.0.2.38
+        DB_PRIVATE_IP      = '10.0.3.9'
+        BACKEND_PRIVATE_IP = '10.0.2.38'
     }
 
     stages {
