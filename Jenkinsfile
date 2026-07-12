@@ -21,7 +21,7 @@ pipeline {
         stage('2. Build Docker Images') {
             steps {
                 echo 'Building Docker images...'
-                sh 'docker build -t frontend-app:latest ./frontend'
+                sh 'docker build --no-cache -t frontend-app:latest ./frontend'
                 sh 'docker build -t backend-api:latest ./backend'
             }
         }
