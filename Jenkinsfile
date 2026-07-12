@@ -39,6 +39,7 @@ pipeline {
                       -p 3306:3306 \
                       -e MYSQL_ROOT_PASSWORD=your_secure_password \
                       -e MYSQL_DATABASE=employee_db \
+                      -e MYSQL_ROOT_HOST='%' \
                       mysql:latest
                 '''
 
